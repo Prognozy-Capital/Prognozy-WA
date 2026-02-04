@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="manifest" href="manifest.json">
+    <script>
+        if ('serviceWorker' in navigator) { 
+            navigator.serviceWorker.register('sw.js'); 
+        }
+    </script>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        .btn { background: #25D366; color: white; padding: 15px; border-radius: 10px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <img src="icon.png" width="100">
+    <h1>Install Channel Shortcut</h1>
+    <p>Tap "Add to Home Screen" when prompted, or use the button below:</p>
+    <a href="https://whatsapp.com/channel/0029Vb76fQMIN9ix2WRN8l2U" class="btn">Open WhatsApp</a>
+</body>
+</html>

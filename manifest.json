@@ -1,0 +1,9 @@
+{
+  "name": "Prognozy Capital",
+  "short_name": "Channel",
+  "start_url": "https://whatsapp.com/channel/0029Vb76fQMIN9ix2WRN8l2U",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#25D366",
+  "icons": [{ "src": "icon.png", "sizes": "192x192", "type": "image/png" }]
+}
